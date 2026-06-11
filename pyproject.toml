@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photoshorter"
+version = "0.1.0"
+description = "Organizador de fotografías para terminal con interfaz TUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Marcos" }]
+keywords = ["fotos", "tui", "organizador", "duplicados", "exif"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "textual>=0.80",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+photoshorter = "photoshorter.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["photoshorter*"]
+
+[tool.setuptools.package-data]
+"photoshorter.tui" = ["*.tcss"]

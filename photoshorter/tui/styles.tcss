@@ -1,0 +1,200 @@
+/* Hoja de estilos de PhotoShorter.
+   Usa las variables de tema de Textual ($primary, $surface, $panel, etc.)
+   para integrarse con los temas claro y oscuro del terminal. */
+
+/* ------------------------------------------------------------------ */
+/* Menú principal                                                      */
+/* ------------------------------------------------------------------ */
+
+#menu-center {
+    height: 1fr;
+    align: center middle;
+}
+
+#menu-panel {
+    width: 56;
+    height: auto;
+    padding: 1 4;
+    background: $panel;
+    border: round $primary;
+}
+
+#menu-logo {
+    width: 100%;
+    content-align: center middle;
+    color: $primary;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#menu-tagline {
+    width: 100%;
+    content-align: center middle;
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+#menu-panel Button {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+/* ------------------------------------------------------------------ */
+/* Formularios comunes                                                 */
+/* ------------------------------------------------------------------ */
+
+.screen-title {
+    width: 100%;
+    padding: 0 1;
+    color: $primary;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#organize-form, #duplicates-form, #compare-form {
+    height: auto;
+    padding: 1 2;
+    background: $panel;
+}
+
+.field-row {
+    height: 3;
+    margin-bottom: 1;
+}
+
+.field-row Input {
+    width: 1fr;
+}
+
+.field-row Select {
+    width: 1fr;
+}
+
+.field-row Button.browse {
+    margin-left: 1;
+}
+
+.field-row Button {
+    margin-right: 1;
+}
+
+.field-row RadioSet {
+    layout: horizontal;
+    height: 3;
+    margin-left: 1;
+    background: transparent;
+    border: none;
+}
+
+.field-row Checkbox {
+    margin-left: 1;
+}
+
+/* ------------------------------------------------------------------ */
+/* Tablas de resultados y barras de estado                             */
+/* ------------------------------------------------------------------ */
+
+#plan-table, #dup-table {
+    height: 1fr;
+    margin: 0 2;
+    border: round $primary-darken-2;
+}
+
+#organize-status, #duplicates-status {
+    height: 3;
+    padding: 1 2;
+}
+
+#summary, #dup-summary {
+    width: 1fr;
+    color: $text-muted;
+}
+
+#progress, #dup-progress {
+    width: 32;
+}
+
+/* ------------------------------------------------------------------ */
+/* Pantalla de comparación                                             */
+/* ------------------------------------------------------------------ */
+
+#compare-result {
+    height: 1fr;
+    margin: 1 2;
+    padding: 1 2;
+    background: $surface;
+    border: round $primary-darken-2;
+}
+
+/* ------------------------------------------------------------------ */
+/* Diálogos modales                                                    */
+/* ------------------------------------------------------------------ */
+
+ConfirmDialog, PathPickerDialog {
+    align: center middle;
+}
+
+#confirm-dialog {
+    width: 64;
+    height: auto;
+    padding: 1 2;
+    background: $panel;
+    border: thick $error;
+}
+
+#confirm-title {
+    width: 100%;
+    content-align: center middle;
+    text-style: bold;
+    color: $error;
+    margin-bottom: 1;
+}
+
+#confirm-message {
+    margin-bottom: 1;
+}
+
+#confirm-buttons {
+    height: 3;
+    align: center middle;
+}
+
+#confirm-buttons Button {
+    margin: 0 1;
+}
+
+#picker-dialog {
+    width: 72;
+    height: 80%;
+    padding: 1 2;
+    background: $panel;
+    border: thick $primary;
+}
+
+#picker-title {
+    width: 100%;
+    content-align: center middle;
+    text-style: bold;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+#picker-dialog DirectoryTree {
+    height: 1fr;
+    border: round $primary-darken-2;
+}
+
+#picker-selected {
+    height: 1;
+    margin: 1 0;
+    color: $text-muted;
+}
+
+#picker-buttons {
+    height: 3;
+    align: center middle;
+}
+
+#picker-buttons Button {
+    margin: 0 1;
+}
